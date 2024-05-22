@@ -1,13 +1,13 @@
 {
-  "name": "assignment2",
+  "name": "apollo-e-commerce",
   "version": "1.0.0",
   "description": "",
   "main": "./dist",
   "scripts": {
-    "start": "node ./dist/server.js",
-    "start:prod": "nodemon ./dist/server.js",
-    "build": "tsc",
-    "dev": "ts-node-dev --respawn --transpile-only ./src/server.ts",
+    "start": "node init && node ./dist/server.js",
+    "start:prod": "node init && nodemon ./dist/server.js",
+    "build": "node init && tsc",
+    "dev": "node init && ts-node-dev --respawn --transpile-only ./src/server.ts",
     "lint": "npx eslint src --ignore-pattern .ts",
     "link:fix": "npx eslint scr --fix",
     "test": "echo \"Error: no test specified\" && exit 1"
